@@ -1,0 +1,86 @@
+[
+  {
+    "name_zh": "思琦",
+    "name_en": "Siqi",
+    "role_zh": "总负责人 / LET'S VISION 负责人 / SwiftGG 技术布道师",
+    "link": "https://x.com/SwiftSIQI",
+    "avatar": "avatars/siqi.jpg"
+  },
+  {
+    "name_zh": "金琛然",
+    "name_en": "Chenran (Kim)",
+    "role_zh": "翻译组负责人 / Lanyard 社区负责人 / 社区工程师",
+    "link": "https://jin.cr",
+    "avatar": "avatars/chenran-kim.jpg"
+  },
+  {
+    "name_zh": "任宇杰",
+    "name_en": "Spatial.Onee",
+    "role_zh": "XR 基地负责人 / SwiftGG 技术布道师",
+    "link": "https://onee.me/",
+    "avatar": "avatars/spatial-onee.jpg"
+  },
+  {
+    "name_zh": "褚勇",
+    "name_en": "Frank",
+    "role_zh": "SwiftGG 技术布道师",
+    "link": "https://x.com/cyongfrank",
+    "avatar": "avatars/frank.jpg"
+  },
+  {
+    "name_zh": "轻舟",
+    "name_en": "Canoe",
+    "role_zh": "SwiftGG 技术布道师 / 社区工程师",
+    "link": "https://x.com/qzcanoe",
+    "avatar": "avatars/canoe.jpg"
+  },
+  {
+    "name_zh": "费费",
+    "name_en": "Faye",
+    "role_zh": "设计负责人 / SwiftGG 技术布道师",
+    "link": "https://x.com/FFFayeFayeFaye",
+    "avatar": "avatars/faye.jpg"
+  },
+  {
+    "name_zh": "刘弨",
+    "name_en": "KookyBread",
+    "role_zh": "社区工程师 / 社交媒体运营专员",
+    "link": "https://x.com/CopilotLiu",
+    "avatar": "avatars/kookybread.jpg"
+  },
+  {
+    "name_zh": "曹雅君",
+    "name_en": "Amber",
+    "role_zh": "设计负责人",
+    "link": null,
+    "avatar": "avatars/amber.jpg"
+  },
+  {
+    "name_zh": "郭心雨",
+    "name_en": "Kiwi Guo",
+    "role_zh": "设计负责人",
+    "link": "https://kiwig.xyz/",
+    "avatar": "avatars/kiwi-guo.jpg"
+  },
+  {
+    "name_zh": "徐政",
+    "name_en": "EyreFree",
+    "role_zh": "社区工程师",
+    "link": "https://github.com/EyreFree",
+    "avatar": "avatars/eyrefree.jpg"
+  },
+  {
+    "name_zh": "李青盈",
+    "name_en": "Chris Li",
+    "role_zh": "社交媒体运营专员",
+    "link": "https://bonjour.bio/ybzb96",
+    "avatar": "avatars/chris-li.jpg"
+  },
+  {
+    "name_zh": "徐驰",
+    "name_en": "xChester",
+    "role_zh": "SwiftGG 技术布道师",
+    "link": "https://x.com/xchester16",
+    "avatar": "avatars/xchester.jpg"
+  }
+]
