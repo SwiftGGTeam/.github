@@ -84,15 +84,13 @@ def lv27():
     stripe = "".join(f'<i style="background:{c}"></i>' for c in ["#ee9a3c", "#62a24a", "#b15c50", "#634272", "#3d74c4"])
     body = f"""
 <div class="tile lv">
-  <div class="top">{logo_svg}<span class="tag">2027 · SHANGHAI</span></div>
+  <div class="top">{logo_svg}</div>
   <div class="markwrap">{mark}</div>
   <div class="center">
-    <div class="eyebrow-lv">LET'S VISION 2027 · 即将开幕</div>
+    <div class="eyebrow-lv">COMING SOON</div>
     <div class="headline">{fl_before}Only Here, AI Like This{fl_after}</div>
-    <div class="cn">在中国举办、面向全球的 Apple 生态产业盛会</div>
-    <div class="meta"><b>2027 年 3 月 27–28 日</b><span class="dot">·</span>上海 · 漕河泾会议中心</div>
-    <div class="meta en">Mar 27 &amp; 28, 2027 · Caohejing Conference Center, Shanghai</div>
-    <div class="cta"><span class="pill lvpill">了解大会</span><span class="lvlink">讲者、展位与赞助申请即将开放 ›</span></div>
+    <div class="meta"><b>March 27–28, 2027</b><span class="dot">·</span>Caohejing Conference Center, Shanghai</div>
+    <div class="cta"><span class="pill lvpill">Learn More</span></div>
   </div>
   <div class="stripe">{stripe}</div>
 </div>"""
@@ -112,7 +110,7 @@ def lv27():
 .fl-b { width: 14px; left: 6px; top: 8px; fill: #32AF51; }
 .fl-a { width: 60px; right: -36px; bottom: -14px; fill: #3588D4; }
 .cn { font-family: 'Songti SC', serif; font-size: 24px; margin-top: 22px; font-weight: 500; }
-.meta { font-size: 18px; margin-top: 18px; }
+.meta { font-size: 18px; margin-top: 30px; }
 .meta.en { font-size: 15px; margin-top: 6px; opacity: .6; }
 .dot { margin: 0 10px; opacity: .5; }
 .cta { margin-top: 30px; display: flex; gap: 22px; align-items: center; }
@@ -130,14 +128,13 @@ def hero():
 <div class="tile dark hero">
   <img class="bird" src="{logo('bird.png')}">
   <div class="h1 big">SwiftGG</div>
-  <div class="sub grey">连接中文开发者与 Apple 生态的非营利社区。</div>
-  <div class="sub-s grey2">A non-profit community bridging Chinese developers and the Apple ecosystem.</div>
+  <div class="sub grey">A non-profit community bridging Chinese developers and the Apple ecosystem.</div>
   <div class="stats">
-    <div><b>100,000+</b><span>开发者参与活动</span></div>
-    <div><b>7,000+</b><span>小时技术内容</span></div>
-    <div><b>2014</b><span>起持续翻译 Swift 官方文档</span></div>
+    <div><b>100K+</b><span>developers at our events</span></div>
+    <div><b>7,000+</b><span>hours of technical content</span></div>
+    <div><b>Since 2014</b><span>translating the official Swift docs</span></div>
   </div>
-  <div class="links"><span class="pill">访问 swiftgg.team</span></div>
+  <div class="links"><span class="pill">Visit swiftgg.team</span></div>
 </div>"""
     css = """
 .hero { background: #000; color: #f5f5f7; justify-content: center; }
@@ -196,17 +193,17 @@ def half(name, bg, fg, logo_file, logo_w, title, sub, cta, link_col=None, sub_co
 
 def halves():
     half("04a-wwdc-playground", "#ffffff", "#1d1d1f", "wwdc.png", 300,
-         "WWDC.playground", "每年六月，和社区伙伴一起在线下观看 WWDC。", "了解活动")
+         "WWDC.playground", "Watch WWDC together in person with the community, every June.", "Learn more")
     half("04b-atswift", "#f5f5f7", "#1d1d1f", "atswift.png", 290,
-         "@Swift 大会", "面向中文 Swift 开发者的年度技术大会。", "回顾往届")
+         "@Swift Conference", "The annual conference for Chinese-speaking Swift developers.", "Past events")
     half("05a-twine", "#000", "#f5f5f7", "bird.png", 190,
-         "Twine", "原文译文即时对照，帮你读懂 Apple 官方文档。", "添加到浏览器")
+         "Twine", "Read Apple’s docs with the original and translation side by side.", "Add to browser")
     half("05b-wwdc-quick-look", "#f5f5f7", "#1d1d1f", "wwdc-quick-look.png", 200,
-         "WWDC Quick Look", "用 AI 快速检索 WWDC 内容，学习更高效。", "开始搜索")
+         "WWDC Quick Look", "Find anything in WWDC sessions with AI.", "Start searching")
     half("06a-xreality-zone", "#f5f5f7", "#1d1d1f", "twine.png", 200,
-         "XReality.Zone", "探索空间计算与 visionOS。", "进入 XR 基地")
+         "XReality.Zone", "Explore spatial computing and visionOS.", "Visit the XR lab")
     half("06b-lanyard", "#ffffff", "#1d1d1f", "lanyard.png", 180,
-         "Lanyard", "独立开发者社区与活动管理平台。", "了解 Lanyard", logo_style="border-radius:40px")
+         "Lanyard", "A community and event platform for indie developers.", "Learn about Lanyard", logo_style="border-radius:40px")
 
 
 # ---------------------------------------------------------------- team
@@ -214,16 +211,15 @@ def team():
     staff = json.load(open(f"{W}/team.json", encoding="utf-8"))   # 核心成员，按显示顺序
     cards = []
     for m in staff:
-        role = (m.get("role_zh") or "").replace("  ", " ")
-        role = role.split("/")[0].strip()
-        cards.append(f"""<div class="m"><img src="file://{SRC}/{m['avatar']}"><b>{html.escape(m['name_zh'])}</b>
-<i>{html.escape(m['name_en'])}</i><span>{html.escape(role)}</span></div>""")
+        role = (m.get("role_en") or "").split("/")[0].strip()
+        cards.append(f"""<div class="m"><img src="file://{SRC}/{m['avatar']}"><b>{html.escape(m['name_en'])}</b>
+<span>{html.escape(role)}</span></div>""")
     body = f"""
 <div class="tile teambg">
-  <div class="h2">核心成员</div>
-  <div class="sub-s muted">SwiftGG 完全由社区运营：一支小小的核心团队，和几十位投身翻译、活动、设计与工程的志愿者。</div>
+  <div class="h2">Core Team</div>
+  <div class="sub-s muted">SwiftGG is run entirely by the community: a small core team and dozens of volunteers in translation, events, design and engineering.</div>
   <div class="grid">{''.join(cards)}</div>
-  <div class="link" style="margin-top:6px">认识整个团队 ›</div>
+  <div class="link" style="margin-top:6px">Meet the whole team ›</div>
 </div>"""
     css = """
 .teambg { background: #fff; color: #1d1d1f; padding-top: 56px; }
@@ -242,10 +238,10 @@ def team():
 def footer():
     body = """
 <div class="tile foot">
-  <div class="h2" style="font-size:34px">一起，让中文开发者社区更好。</div>
-  <div class="sub-s" style="color:#6e6e73;margin-top:10px">翻译、演讲、设计、工程——总有一个位置适合你。</div>
-  <div class="links" style="margin-top:22px"><span class="pill">加入我们</span></div>
-  <div class="fine">swiftgg.team　·　hello@swiftgg.team　·　github.com/SwiftGGTeam<br>SwiftGG 是一个非营利组织。Copyright © 2026 SwiftGG。</div>
+  <div class="h2" style="font-size:31px">Together, let’s make the Chinese developer community better.</div>
+  <div class="sub-s" style="color:#6e6e73;margin-top:10px">Translation, talks, design, engineering — there’s a place for you.</div>
+  <div class="links" style="margin-top:22px"><span class="pill">Join Us</span></div>
+  <div class="fine">swiftgg.team　·　hello@swiftgg.team　·　github.com/SwiftGGTeam<br>SwiftGG is a non-profit organization. Copyright © 2026 SwiftGG.</div>
 </div>"""
     css = """
 .foot { background: #f5f5f7; color: #1d1d1f; padding-top: 54px; }
@@ -254,6 +250,6 @@ def footer():
     render("08-footer", 1000, 340, body, css)
 
 
-which = sys.argv[2:] or ["lv27", "hero", "doc", "halves", "team", "footer"]
+which = sys.argv[1:] or ["lv27", "hero", "doc", "halves", "team", "footer"]
 for fn in which:
     globals()[fn]()
